@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Mesa | Bienvenida</title>
+    <link rel="stylesheet" href="landing.css" />
+  </head>
+  <body>
+    <main class="landing-page" data-theme="light">
+      <header class="landing-header">
+        <a class="landing-brand" href="principal.html"><span>M</span><strong>La Mesa</strong></a>
+        <a class="landing-menu" href="principal.html">☰ &nbsp; Menú</a>
+      </header>
+      <section class="landing-main">
+        <div class="landing-welcome">
+          <small class="landing-kicker">RESTAURANTE ARTESANAL</small>
+          <h1>El buen sabor empieza en La Mesa.</h1>
+          <p>Saborea qué rico, piensa mientras cocinas de manera única y más de nuestros servicios.</p>
+        </div>
+        <article class="landing-feature">
+          <img src="../../recursos/productos/pasta-artesanal.png" alt="Pasta artesanal de la casa" />
+          <div class="landing-feature-copy">
+            <small>MENÚ EN CASA, PARA COMPARTIR</small>
+            <h2>Menú La Mesa</h2>
+            <p>Entradas, platos fuertes, postres y bebidas. Todo el sabor de nuestra cocina en solo lugar.</p>
+            <div class="landing-tags"><span>Entradas</span><span>Platos fuertes</span><span>Postres</span></div>
+            <a class="landing-button" href="principal.html">Ver menú completo</a>
+          </div>
+        </article>
+        <section class="landing-experience">
+          <small class="landing-kicker">NUESTRA ESENCIA</small>
+          <h2>De nuestra cocina a tu mesa.</h2>
+          <p>Ingredientes locales, preparaciones cuidadas y el tiempo que cada plato merece.</p>
+          <div class="landing-values">
+            <div><strong>01</strong><span>Ingredientes locales</span></div>
+            <div><strong>02</strong><span>Cocina artesanal</span></div>
+            <div><strong>03</strong><span>Pasión compartida</span></div>
+          </div>
+        </section>
+        <section class="landing-account">
+          <h2>Tus favoritos, siempre a mano.</h2>
+          <p>Crea tu cuenta para guardar los platos que más te gustan.</p>
+          <a class="landing-button" href="../registro/registro.html">Crear cuenta</a>
+        </section>
+      </section>
+      <footer class="landing-footer">
+        <strong>M &nbsp; La Mesa</strong>
+        <div class="landing-footer-links">
+          <span>Política de Privacidad · Términos y Condiciones</span>
+          <span>Armenia, Quindío, Colombia</span>
+          <span>+57 123 456 8901</span>
+        </div>
+      </footer>
+    </main>
+    <script>
+      const landing = document.querySelector(".landing-page");
+      landing.dataset.theme = localStorage.getItem("temaLaMesa") || "light";
+    </script>
+  </body>
+</html>

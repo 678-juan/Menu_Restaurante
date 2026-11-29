@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Mesa | Alimentos guardados</title>
+    <link rel="stylesheet" href="css/principal.css" />
+    <link rel="stylesheet" href="guardados.css" />
+  </head>
+  <body>
+    <main class="saved-page" data-theme="light">
+      <header class="saved-header">
+        <a class="saved-brand" href="principal.html"><span>M</span><strong>La Mesa</strong></a>
+        <a href="principal.html">☰ &nbsp; Menú</a>
+      </header>
+      <section class="saved-content">
+        <small class="menu-kicker">TU COLECCIÓN PERSONAL</small>
+        <h1>Alimentos guardados</h1>
+        <p>Los sabores que quieres volver a disfrutar, en un solo lugar.</p>
+        <label class="saved-search"><span>⌕</span><input type="search" placeholder="Buscar en tus guardados..." data-buscar-guardados /></label>
+        <div class="saved-grid" data-guardados></div>
+        <button class="landing-button" type="button" data-explorar>Explorar más alimentos</button>
+      </section>
+    </main>
+    <script type="module" src="js/guardados.js"></script>
+  </body>
+</html>

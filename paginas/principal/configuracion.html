@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Mesa | Configuración de cuenta</title>
+    <link rel="stylesheet" href="guardados.css" />
+  </head>
+  <body>
+    <main class="saved-page" data-theme="light">
+      <header class="saved-header">
+        <a class="saved-brand" href="principal.html"><span>M</span><strong>La Mesa</strong></a>
+        <a href="principal.html">☰ &nbsp; Menú</a>
+      </header>
+      <section class="saved-content">
+        <a href="principal.html">← &nbsp; Volver al menú</a>
+        <small class="menu-kicker">CUENTA Y SEGURIDAD</small>
+        <h1>Configuración de cuenta</h1>
+        <p>Administra tu información y personaliza tu experiencia.</p>
+        <nav class="config-list">
+          <a href="../registro/registro.html"><span>♙</span><div><strong>Modificar información</strong><small>Nombre, correo y teléfono</small></div><b>›</b></a>
+          <a href="../inicio-sesion/recuperar.html"><span>▣</span><div><strong>Cambiar contraseña</strong><small>Actualiza tu acceso seguro</small></div><b>›</b></a>
+          <a href="#"><span>◉</span><div><strong>Preferencias alimentarias</strong><small>Aceptar gustos y cocina</small></div><b>›</b></a>
+          <a href="#"><span>♧</span><div><strong>Notificaciones</strong><small>Novedades y comunicaciones</small></div><b>›</b></a>
+          <a href="#"><span>☼</span><div><strong>Apariencia</strong><small>Elige cómo ves La Mesa</small></div><b id="tema-actual">Claro</b></a>
+        </nav>
+        <button class="config-logout" type="button" data-cerrar-sesion>Cerrar sesión</button>
+        <button class="config-delete" type="button" data-eliminar-cuenta>Eliminar cuenta</button>
+      </section>
+    </main>
+    <script type="module" src="js/configuracion.js"></script>
+  </body>
+</html>

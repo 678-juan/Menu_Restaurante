@@ -5,6 +5,7 @@ import { obtenerProductosDisponibles } from "../../../compartido/js/supabase/pro
 import { renderizarProductos, configurarFiltrosProductos } from "./principal/catalogo.js";
 
 import { configurarAjustesPrincipal } from "./principal/ajustes.js";
+import { obtenerUsuario } from "../../../compartido/js/supabase/autenticacion.js";
 
 
 
@@ -25,3 +26,18 @@ async function cargarCatalogo() {
 }
 
 cargarCatalogo();
+
+async function configurarEstadoSesion() {
+  const usuario = await obtenerUsuario();
+  document.querySelectorAll("[data-enlace-usuario]").forEach((enlace) => {
+    enlace.classList.toggle("is-hidden", !usuario);
+  });
+
+  const enlaceSesion = document.querySelector("[data-enlace-sesion]");
+  if (usuario) {
+    enlaceSesion.textContent = "♙  Mi cuenta";
+    enlaceSesion.href = "configuracion.html";
+  }
+}
+
+configurarEstadoSesion();

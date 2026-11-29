@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Mesa | Recuperar contraseña</title>
+    <link rel="stylesheet" href="../registro/css/registro.css" />
+  </head>
+  <body>
+    <main class="auth-page" data-page="recover">
+      <section class="auth-content">
+        <div class="mobile-status" aria-hidden="true"><span>9:41</span><span>◼︎ ◉ ▰</span></div>
+        <div class="auth-wrapper">
+          <header class="brand-header"><span class="logo-badge">M</span><div class="brand-name"><strong>La Mesa</strong><small>RESTAURANTE ARTESANAL</small></div></header>
+          <section class="screen">
+            <header class="screen-heading">
+              <h2>¿Olvidaste tu contraseña?</h2>
+              <p>No te preocupes. Ingresa el correo asociado a tu cuenta para recuperar el acceso.</p>
+            </header>
+            <form class="auth-card" data-form="recover">
+              <div class="field"><label for="recover-email">Correo electrónico</label><div class="input-control"><img src="../../recursos/iconos/correo.svg" alt="" /><input id="recover-email" name="email" type="email" autocomplete="email" placeholder="tu@correo.com" required /></div></div>
+              <p class="form-help">Te enviaremos un enlace para crear una nueva contraseña.</p>
+              <button class="submit-button" type="submit">Enviar enlace de recuperación</button>
+              <small>Si no encuentras el correo, revisa tu carpeta de spam.</small>
+            </form>
+          </section>
+          <a class="back-home" href="inicio-sesion.html">← &nbsp; Volver a iniciar sesión</a>
+        </div>
+        <footer class="auth-footer">© 2026 La Mesa. Todos los derechos reservados.</footer>
+        <p class="feedback" role="status" aria-live="polite"></p>
+      </section>
+    </main>
+    <script type="module" src="js/recuperar.js"></script>
+  </body>
+</html>

@@ -8,6 +8,7 @@ const cardTemplate = (product) => `
       <img src="${product.image}" alt="${product.name}" loading="lazy" />
 
       <span class="product-tag ${product.tagStyle ? `product-tag--${product.tagStyle}` : ""}">${product.tag}</span>
+      <button class="save-product" type="button" data-save-product="${product.name}" aria-label="Guardar ${product.name}">♡</button>
 
     </div>
 
@@ -45,6 +46,23 @@ export function renderizarProductos(items) {
 
     });
 
+  });
+
+  container.querySelectorAll("[data-save-product]").forEach((button) => {
+    const nombre = button.dataset.saveProduct;
+    const guardados = JSON.parse(localStorage.getItem("alimentosGuardados") || "[]");
+    button.textContent = guardados.includes(nombre) ? "♥" : "♡";
+
+    button.addEventListener("click", () => {
+      const actuales = JSON.parse(localStorage.getItem("alimentosGuardados") || "[]");
+      const yaGuardado = actuales.includes(nombre);
+      const nuevos = yaGuardado
+        ? actuales.filter((item) => item !== nombre)
+        : [...actuales, nombre];
+      localStorage.setItem("alimentosGuardados", JSON.stringify(nuevos));
+      button.textContent = yaGuardado ? "♡" : "♥";
+      button.setAttribute("aria-label", yaGuardado ? `Guardar ${nombre}` : `Quitar ${nombre} de guardados`);
+    });
   });
 
 }
